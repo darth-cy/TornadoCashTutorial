@@ -199,7 +199,7 @@ const Interface = () => {
                         </div>
                     ) : (
                         <div className="container">
-                            <div className="navbar-left"><h5>NFTA-Tornado</h5></div>
+                            <div className="navbar-left"><h5>Tornado Cash Tutorial</h5></div>
                             <div className="navbar-right">
                                 <button 
                                     className="btn btn-primary" 

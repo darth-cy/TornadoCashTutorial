@@ -1,8 +1,10 @@
-# NFTA Tornado Resources
+# Tornado Cash Tutorial
 
 **Learn how the pieces of a zero-knowledge mixer fit together.**
 
-Slides, notes, Circom circuits, and application code from NFTA's Tornado tutorial series. The original video series has been taken down; this repository preserves its resources as a standalone learning archive.
+Slides, notes, Circom circuits, Solidity contracts, and the complete demo frontend for learning how a Tornado Cash-style mixer is assembled. Originally created for NFTA's Tornado tutorial series, this repository brings the series resources and application code together.
+
+The original video series has been taken down; the resources are preserved here as a standalone learning archive.
 
 The material follows a path from finite fields and discrete logarithms to arithmetic circuits, Groth16 proofs, and an educational ETH mixer prototype.
 
@@ -14,7 +16,7 @@ The material follows a path from finite fields and discrete logarithms to arithm
 - **The building blocks:** Circom examples, MiMC5 and Pedersen hashing code, and Groth16 setup/proof artifacts.
 - **The application:** Solidity contracts, withdrawal and commitment circuits, and a Next.js frontend assembled in `finale/`.
 
-The companion [`NFTA-Tornado`](https://github.com/darth-cy/NFTA-Tornado) repository packages the frontend separately. This archive also includes the circuit and contract source that explain what sits behind that interface.
+The complete application lives under [`finale/`](finale/). The frontend from the original `NFTA-Tornado` project is included in [`finale/frontend/`](finale/frontend/), alongside the circuit and contract source. Its witness calculator, contract ABI, WASM files, proving key, and static assets are all included. See the [frontend setup guide](finale/frontend/README.md) to get started.
 
 ## Series map
 
